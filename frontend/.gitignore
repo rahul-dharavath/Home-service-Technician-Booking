@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+frontend/node_modules/
+home-services-frontend/node_modules/
+
+# Frontend build
+frontend/dist/
+home-services-frontend/dist/
